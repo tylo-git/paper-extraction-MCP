@@ -1,0 +1,30 @@
+{
+  "papers_dir": "papers",
+  "output_dir": "outputs",
+  "description": "Paper Extraction MCP - Configuration File",
+
+  "extraction_prompt": [
+    "You are an academic information extraction assistant.",
+    "Your task is to read the full text of a research paper and extract structured information.",
+    "",
+    "### INSTRUCTIONS ###",
+    "Define your extraction fields below. The prompt supports both string and array format.",
+    "Customize the field names, categories, and extraction rules to match your research domain.",
+    "",
+    "### EXAMPLE (Typhoon Disaster Governance) ###",
+    "See config.json for a complete working example with 5 metadata fields + 7 category fields.",
+    "",
+    "### OUTPUT FORMAT ###",
+    "Output a single JSON object. Metadata fields as strings, category fields as arrays of strings.",
+    "Do not include any text outside the JSON object."
+  ],
+
+  "llm_config": {
+    "enabled": true,
+    "provider": "openai",
+    "model": "gpt-4o",
+    "api_key": "YOUR_API_KEY_HERE",
+    "api_base": "https://api.openai.com/v1",
+    "temperature": 0
+  }
+}
